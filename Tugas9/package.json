@@ -1,0 +1,16 @@
+{
+  "name": "Tugas9",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "@types/node": "^26.6.11",
+    "hono": "^4.13.16"
+  },
+  "devDependencies": {
+    "wrangler": "^4.110.0"
+  }
+}
