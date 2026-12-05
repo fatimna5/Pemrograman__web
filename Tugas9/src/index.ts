@@ -26,7 +26,7 @@ let inventaris: Inventaris[] = [
     nama: 'Proyektor',
     kategori: 'Elektronik',
     kondisi: 'Baik',
-    jumlah: 5,
+    jumlah: 4,
     lokasi: 'Lab Multimedia'
   },
   {
